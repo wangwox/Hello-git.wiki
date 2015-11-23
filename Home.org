@@ -1,0 +1,3 @@
+Welcome to the Hello-git wiki!
+
+* 这是第一个wiki
